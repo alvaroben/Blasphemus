@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro; // NUEVO: para usar TextMeshPro
 
 public class MovimientoPersonaje : MonoBehaviour
 {
@@ -11,14 +12,20 @@ public class MovimientoPersonaje : MonoBehaviour
     public float radioChequeo = 0.2f;
     public LayerMask capaSuelo;
 
+    [Header("Contador")]
+    public TextMeshProUGUI contadorTexto; // arrastra aquí ContadorJuego
+
+    private int beadMarked = 0, beadGold = 0, chalice = 0;
+
     private Rigidbody2D rb;
-    private Animator anim;        // NUEVO
+    private Animator anim;
     private bool OnGround;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        anim = GetComponent<Animator>();   // NUEVO
+        anim = GetComponent<Animator>();
+        ActualizarContador(); // muestra los ceros al inicio
     }
 
     void Update()
@@ -33,12 +40,36 @@ public class MovimientoPersonaje : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, fuerzaSalto);
         }
 
-        // --- NUEVO: avisar al Animator ---
         anim.SetFloat("Speed", Mathf.Abs(ejeX));
         anim.SetBool("OnGround", OnGround);
 
-        // Opcional: voltear el sprite según la dirección
         if (ejeX != 0)
             transform.localScale = new Vector3(Mathf.Sign(ejeX), 1, 1);
+    }
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Collectible"))
+        {
+            Collectible c = other.GetComponent<Collectible>();
+            if (c != null)
+            {
+                switch (c.tipo)
+                {
+                    case "BeadMarked": beadMarked++; break;
+                    case "BeadGold":   beadGold++;   break;
+                    case "Chalice":    chalice++;    break;
+                }
+            }
+            Destroy(other.gameObject); // destruye el objeto recogido
+            ActualizarContador();
+        }
+    }
+
+    void ActualizarContador()
+    {
+        contadorTexto.text = "BeadMarked: " + beadMarked +
+                             " | BeadGold: " + beadGold +
+                             " | Chalice: " + chalice;
     }
 }
