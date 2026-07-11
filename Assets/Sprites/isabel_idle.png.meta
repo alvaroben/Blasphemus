@@ -1,0 +1,2810 @@
+fileFormatVersion: 2
+guid: 0da83dd8db9480e499aa718cf81ea14d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1463116042561160091
+    second: isabel_idle_0
+  - first:
+      213: 521759767228238169
+    second: isabel_idle_1
+  - first:
+      213: 482556513252867017
+    second: isabel_idle_2
+  - first:
+      213: -2307812491671512139
+    second: isabel_idle_3
+  - first:
+      213: -6312756297445482913
+    second: isabel_idle_4
+  - first:
+      213: -5750688021059240156
+    second: isabel_idle_5
+  - first:
+      213: 6596156981798173680
+    second: isabel_idle_6
+  - first:
+      213: 2345528521345668170
+    second: isabel_idle_7
+  - first:
+      213: -4733806198872260236
+    second: isabel_idle_8
+  - first:
+      213: 8087359430969469211
+    second: isabel_idle_9
+  - first:
+      213: -4249212362946097352
+    second: isabel_idle_10
+  - first:
+      213: 1566876483965479422
+    second: isabel_idle_11
+  - first:
+      213: -2239470776360236183
+    second: isabel_idle_12
+  - first:
+      213: -1197120035440575816
+    second: isabel_idle_13
+  - first:
+      213: -5307676990383825914
+    second: isabel_idle_14
+  - first:
+      213: -6597492302119386032
+    second: isabel_idle_15
+  - first:
+      213: -1217574106832745808
+    second: isabel_idle_16
+  - first:
+      213: 7102598548117087002
+    second: isabel_idle_17
+  - first:
+      213: -2545464547373859565
+    second: isabel_idle_18
+  - first:
+      213: -6080500568807393564
+    second: isabel_idle_19
+  - first:
+      213: 8788720063903091827
+    second: isabel_idle_20
+  - first:
+      213: 1447020632792539058
+    second: isabel_idle_21
+  - first:
+      213: 6557427722591869021
+    second: isabel_idle_22
+  - first:
+      213: -5026855792942902001
+    second: isabel_idle_23
+  - first:
+      213: -6217986088880083203
+    second: isabel_idle_24
+  - first:
+      213: 2609031909306160516
+    second: isabel_idle_25
+  - first:
+      213: 4231535693249646628
+    second: isabel_idle_26
+  - first:
+      213: 1345256648155275419
+    second: isabel_idle_27
+  - first:
+      213: 575936459599097292
+    second: isabel_idle_28
+  - first:
+      213: -7847725941551860760
+    second: isabel_idle_29
+  - first:
+      213: 1995441029712100089
+    second: isabel_idle_30
+  - first:
+      213: -1458116060969485394
+    second: isabel_idle_31
+  - first:
+      213: 4071914470563754487
+    second: isabel_idle_32
+  - first:
+      213: 329908120458503028
+    second: isabel_idle_33
+  - first:
+      213: -4861908455568335114
+    second: isabel_idle_34
+  - first:
+      213: 235504763329209598
+    second: isabel_idle_35
+  - first:
+      213: 6713248812706845433
+    second: isabel_idle_36
+  - first:
+      213: 3474698301599102418
+    second: isabel_idle_37
+  - first:
+      213: -4420590721723982301
+    second: isabel_idle_38
+  - first:
+      213: -3036283258789756305
+    second: isabel_idle_39
+  - first:
+      213: -8828634525927832531
+    second: isabel_idle_40
+  - first:
+      213: -5895726398385426006
+    second: isabel_idle_41
+  - first:
+      213: -3820269851571627026
+    second: isabel_idle_42
+  - first:
+      213: -7668154969218993227
+    second: isabel_idle_43
+  - first:
+      213: -4978429029135476562
+    second: isabel_idle_44
+  - first:
+      213: 8251046629571614306
+    second: isabel_idle_45
+  - first:
+      213: 8481894959005156552
+    second: isabel_idle_46
+  - first:
+      213: -8684017340850140179
+    second: isabel_idle_47
+  - first:
+      213: -5971696633186282481
+    second: isabel_idle_48
+  - first:
+      213: -9010747218280884802
+    second: isabel_idle_49
+  - first:
+      213: 2747033577730715800
+    second: isabel_idle_50
+  - first:
+      213: 5716593868558718533
+    second: isabel_idle_51
+  - first:
+      213: -7369768887747590257
+    second: isabel_idle_52
+  - first:
+      213: 9019159926405497729
+    second: isabel_idle_53
+  - first:
+      213: 2340490474420776511
+    second: isabel_idle_54
+  - first:
+      213: 2438568902446700611
+    second: isabel_idle_55
+  - first:
+      213: -6260199848501738789
+    second: isabel_idle_56
+  - first:
+      213: 6480637403727297881
+    second: isabel_idle_57
+  - first:
+      213: 4477920214140133300
+    second: isabel_idle_58
+  - first:
+      213: 9092967531327183443
+    second: isabel_idle_59
+  - first:
+      213: 4817126343472918606
+    second: isabel_idle_60
+  - first:
+      213: -1406809358013845586
+    second: isabel_idle_61
+  - first:
+      213: -7198010882513352342
+    second: isabel_idle_62
+  - first:
+      213: -2940201308674857646
+    second: isabel_idle_63
+  - first:
+      213: -5368666610334905456
+    second: isabel_idle_64
+  - first:
+      213: 2900058333011566748
+    second: isabel_idle_65
+  - first:
+      213: 5090010106316179778
+    second: isabel_idle_66
+  - first:
+      213: -7518473710871054934
+    second: isabel_idle_67
+  - first:
+      213: 6968328210731964177
+    second: isabel_idle_68
+  - first:
+      213: 4202263214936167566
+    second: isabel_idle_69
+  - first:
+      213: -3887217057552899326
+    second: isabel_idle_70
+  - first:
+      213: 6318633080072528610
+    second: isabel_idle_71
+  - first:
+      213: -380495262549361458
+    second: isabel_idle_72
+  - first:
+      213: -6059479254816612291
+    second: isabel_idle_73
+  - first:
+      213: -3566953405321504374
+    second: isabel_idle_74
+  - first:
+      213: -2789829501046510144
+    second: isabel_idle_75
+  - first:
+      213: -7321462479696346609
+    second: isabel_idle_76
+  - first:
+      213: -6441438768038774808
+    second: isabel_idle_77
+  - first:
+      213: 5279695086997768695
+    second: isabel_idle_78
+  - first:
+      213: 8013494097716456332
+    second: isabel_idle_79
+  - first:
+      213: 511732517213829430
+    second: isabel_idle_80
+  - first:
+      213: 8314444962913933478
+    second: isabel_idle_81
+  - first:
+      213: -8040005907002395951
+    second: isabel_idle_82
+  - first:
+      213: -3493082404850882257
+    second: isabel_idle_83
+  - first:
+      213: 1747529490577212308
+    second: isabel_idle_84
+  - first:
+      213: 3908581171148324944
+    second: isabel_idle_85
+  - first:
+      213: 177666419267295132
+    second: isabel_idle_86
+  - first:
+      213: 7515841556395127618
+    second: isabel_idle_87
+  - first:
+      213: -1535133724088880065
+    second: isabel_idle_88
+  - first:
+      213: 5418404751076729580
+    second: isabel_idle_89
+  - first:
+      213: -5893543144184032639
+    second: isabel_idle_90
+  - first:
+      213: 5309803785338444607
+    second: isabel_idle_91
+  - first:
+      213: -6090346263379398105
+    second: isabel_idle_92
+  - first:
+      213: -1197795099117647103
+    second: isabel_idle_93
+  - first:
+      213: -127466007710401497
+    second: isabel_idle_94
+  - first:
+      213: -5216255668072420781
+    second: isabel_idle_95
+  - first:
+      213: 7774261566682182476
+    second: isabel_idle_96
+  - first:
+      213: -5126726046826893100
+    second: isabel_idle_97
+  - first:
+      213: -3411580397357117979
+    second: isabel_idle_98
+  - first:
+      213: 6968492470436976802
+    second: isabel_idle_99
+  - first:
+      213: -1980307084708996959
+    second: isabel_idle_100
+  - first:
+      213: -7711617873135742972
+    second: isabel_idle_101
+  - first:
+      213: 6258801699112796380
+    second: isabel_idle_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: isabel_idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 284
+        width: 108
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 1, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c77f116b7f1bbe0800000000000000
+      internalID: -1463116042561160091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 246
+        width: 104
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959cabf6eb9ad3700800000000000000
+      internalID: 521759767228238169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_2
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 390
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbfc74979262b600800000000000000
+      internalID: 482556513252867017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_3
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 288
+        width: 72
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbd5b124c009ffd0800000000000000
+      internalID: -2307812491671512139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_4
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 392
+        width: 84
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ed62908959468a0800000000000000
+      internalID: -6312756297445482913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_5
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 390
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f7baa96b37130b0800000000000000
+      internalID: -5750688021059240156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_6
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 288
+        width: 72
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbfac6b3d14a8b50800000000000000
+      internalID: 6596156981798173680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_7
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 392
+        width: 84
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a441b5553cdfc8020800000000000000
+      internalID: 2345528521345668170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_8
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 390
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4714da8c7542e4eb0800000000000000
+      internalID: -4733806198872260236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_9
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 286
+        width: 97
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1927d5cd821c3070800000000000000
+      internalID: 8087359430969469211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_10
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 286
+        width: 97
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f46638ed3c705c0800000000000000
+      internalID: -4249212362946097352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_11
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 284
+        width: 97
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9eca94cd9aeb510800000000000000
+      internalID: 1566876483965479422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_12
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 380
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b0e22b13dcbe0e0800000000000000
+      internalID: -2239470776360236183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_13
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 385
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8babf0e9ba9f26fe0800000000000000
+      internalID: -1197120035440575816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 380
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c58a506e75756b0800000000000000
+      internalID: -5307676990383825914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_15
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 385
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054cccbc4bff074a0800000000000000
+      internalID: -6597492302119386032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_16
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 375
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba45820dce4a1fe0800000000000000
+      internalID: -1217574106832745808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_17
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 369
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1369b29fbf719260800000000000000
+      internalID: 7102598548117087002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_18
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 375
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d3e690b71bcacd0800000000000000
+      internalID: -2545464547373859565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_19
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 369
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6bca3d2f8bd9ba0800000000000000
+      internalID: -6080500568807393564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_20
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 0
+        width: 107
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cca4f555ec7f970800000000000000
+      internalID: 8788720063903091827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_21
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 144
+        width: 72
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf92405999d41410800000000000000
+      internalID: 1447020632792539058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_22
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 247
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58136d55c9a00b50800000000000000
+      internalID: 6557427722591869021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_23
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 246
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05168c2a450d3ab0800000000000000
+      internalID: -5026855792942902001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_24
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 144
+        width: 72
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe6bf1b89645b9a0800000000000000
+      internalID: -6217986088880083203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_25
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 247
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4855ad1c2b4253420800000000000000
+      internalID: 2609031909306160516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_26
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 246
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420188a1b4f69ba30800000000000000
+      internalID: 4231535693249646628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_27
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 143
+        width: 76
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9027054bcf4ba210800000000000000
+      internalID: 1345256648155275419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_28
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 238
+        width: 84
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccda99798232ef700800000000000000
+      internalID: 575936459599097292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_29
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 244
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3fe2fc5d6471390800000000000000
+      internalID: -7847725941551860760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_30
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 143
+        width: 76
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9faba325b0b31bb10800000000000000
+      internalID: 1995441029712100089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_31
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 245
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab3f900b2bb3cbe0800000000000000
+      internalID: -1458116060969485394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_32
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 244
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1b9b513a8528830800000000000000
+      internalID: 4071914470563754487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_33
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 142
+        width: 76
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473227800b1149400800000000000000
+      internalID: 329908120458503028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_34
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 243
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe9167e408078cb0800000000000000
+      internalID: -4861908455568335114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_35
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 238
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef46621a55ea44300800000000000000
+      internalID: 235504763329209598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_36
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 235
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f254321a304a2d50800000000000000
+      internalID: 6713248812706845433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_37
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 240
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5b77012bb983030800000000000000
+      internalID: 3474698301599102418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_38
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 235
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e114ee828e6a2c0800000000000000
+      internalID: -4420590721723982301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_39
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 240
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f620f5a8674fcd5d0800000000000000
+      internalID: -3036283258789756305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_40
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 238
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24825ebca36a7580800000000000000
+      internalID: -8828634525927832531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_41
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 238
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1f75bd31c2e2ea0800000000000000
+      internalID: -5895726398385426006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_42
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 236
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb50f68fccabfac0800000000000000
+      internalID: -3820269851571627026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_43
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 230
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b33e01eead359590800000000000000
+      internalID: -7668154969218993227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_44
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 230
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea813e2cc2119eab0800000000000000
+      internalID: -4978429029135476562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_45
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 228
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266dcc4913b918270800000000000000
+      internalID: 8251046629571614306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_46
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 233
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4cda5b68eb5b570800000000000000
+      internalID: 8481894959005156552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_47
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 228
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb8b470d3c2c7780800000000000000
+      internalID: -8684017340850140179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_48
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 233
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0419803d85402da0800000000000000
+      internalID: -5971696633186282481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_49
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 226
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5578d552563f280800000000000000
+      internalID: -9010747218280884802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_50
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 231
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890b5ba0c7c6f1620800000000000000
+      internalID: 2747033577730715800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_51
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 221
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5465e9ce5db655f40800000000000000
+      internalID: 5716593868558718533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_52
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 221
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8744194e3259b990800000000000000
+      internalID: -7369768887747590257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 107
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18386d1ea2e7a2d70800000000000000
+      internalID: 9019159926405497729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_54
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 72
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e2900afa71b7020800000000000000
+      internalID: 2340490474420776511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_55
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 103
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34856a62f7987d120800000000000000
+      internalID: 2438568902446700611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_56
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 101
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2891fd76d4f19a0800000000000000
+      internalID: -6260199848501738789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_57
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 0
+        width: 72
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d764ff169dfe950800000000000000
+      internalID: 6480637403727297881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_58
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 103
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf1d50b5b4c42e30800000000000000
+      internalID: 4477920214140133300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_59
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 101
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35adaea0bc5b03e70800000000000000
+      internalID: 9092967531327183443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_60
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 76
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4031ec13eed9d240800000000000000
+      internalID: 4817126343472918606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_61
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 99
+        width: 84
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafa3eca7520a7ce0800000000000000
+      internalID: -1406809358013845586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_62
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 96
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6945623d378b1c90800000000000000
+      internalID: -7198010882513352342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_63
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 0
+        width: 72
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255eb44dc7e4237d0800000000000000
+      internalID: -2940201308674857646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_64
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 102
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bcc7d892aae75b0800000000000000
+      internalID: -5368666610334905456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_65
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 96
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90e01f40b31f3820800000000000000
+      internalID: 2900058333011566748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_66
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 0
+        width: 72
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249cf12493953a640800000000000000
+      internalID: 5090010106316179778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_67
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 101
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5fa6a9ef309a790800000000000000
+      internalID: -7518473710871054934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_68
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 96
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117130f769974b060800000000000000
+      internalID: 6968328210731964177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_69
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 0
+        width: 76
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8416f22120715a30800000000000000
+      internalID: 4202263214936167566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_70
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 101
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20368b77ea4dd0ac0800000000000000
+      internalID: -3887217057552899326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_71
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 96
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e261cb0f4b40b750800000000000000
+      internalID: 6318633080072528610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_72
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 0
+        width: 97
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccb60d139538baf0800000000000000
+      internalID: -380495262549361458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_73
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 0
+        width: 72
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30aec4e8b768eba0800000000000000
+      internalID: -6059479254816612291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_74
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 101
+        width: 84
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a891171c6c2af7ec0800000000000000
+      internalID: -3566953405321504374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_75
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 96
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cda73699d88849d0800000000000000
+      internalID: -2789829501046510144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_76
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 91
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02495d5aa0f46a90800000000000000
+      internalID: -7321462479696346609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_77
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 96
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e77e9491996b96a0800000000000000
+      internalID: -6441438768038774808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_78
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 91
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f980e665be354940800000000000000
+      internalID: 5279695086997768695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_79
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 96
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b2410bc66a53f60800000000000000
+      internalID: 8013494097716456332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_80
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 90
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639fb8c530a0a1700800000000000000
+      internalID: 511732517213829430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_81
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 95
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8550754a7d26370800000000000000
+      internalID: 8314444962913933478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_82
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 90
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d27411b9392c6090800000000000000
+      internalID: -8040005907002395951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_83
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 95
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2922b75f04168fc0800000000000000
+      internalID: -3493082404850882257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_84
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 94
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493cf5810d8704810800000000000000
+      internalID: 1747529490577212308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_85
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 94
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050831addd11e3630800000000000000
+      internalID: 3908581171148324944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_86
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 94
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9751f0caa2377200800000000000000
+      internalID: 177666419267295132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_87
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 86
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243fc0d2312ad4860800000000000000
+      internalID: 7515841556395127618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_88
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 86
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34b5fce20c12bae0800000000000000
+      internalID: -1535133724088880065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_89
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 85
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2a735c96a023b40800000000000000
+      internalID: 5418404751076729580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_90
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 85
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182d8765cbde53ea0800000000000000
+      internalID: -5893543144184032639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_91
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 84
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b5f14096630b940800000000000000
+      internalID: 5309803785338444607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_92
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 89
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722b42c675eba7ba0800000000000000
+      internalID: -6090346263379398105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_93
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 84
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b836b14b3906fe0800000000000000
+      internalID: -1197795099117647103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_94
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 89
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cfb7167562b3ef0800000000000000
+      internalID: -127466007710401497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_95
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 84
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35aece65b132c97b0800000000000000
+      internalID: -5216255668072420781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_96
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 89
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43301184b9b3eb60800000000000000
+      internalID: 7774261566682182476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_97
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 77
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0f32ea2d53ad8b0800000000000000
+      internalID: -5126726046826893100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_98
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 77
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edc7d434b1a7a0d0800000000000000
+      internalID: -3411580397357117979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_99
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 76
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a851603bfe05b060800000000000000
+      internalID: 6968492470436976802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_100
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 75
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a81bb5d2398484e0800000000000000
+      internalID: -1980307084708996959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_101
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 75
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400d03cf664daf490800000000000000
+      internalID: -7711617873135742972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_idle_102
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 2
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0ca3b1cfabbd650800000000000000
+      internalID: 6258801699112796380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 51e389eec745c0649b7e525dd1c9bcc9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      isabel_idle_0: -1463116042561160091
+      isabel_idle_1: 521759767228238169
+      isabel_idle_10: -4249212362946097352
+      isabel_idle_100: -1980307084708996959
+      isabel_idle_101: -7711617873135742972
+      isabel_idle_102: 6258801699112796380
+      isabel_idle_11: 1566876483965479422
+      isabel_idle_12: -2239470776360236183
+      isabel_idle_13: -1197120035440575816
+      isabel_idle_14: -5307676990383825914
+      isabel_idle_15: -6597492302119386032
+      isabel_idle_16: -1217574106832745808
+      isabel_idle_17: 7102598548117087002
+      isabel_idle_18: -2545464547373859565
+      isabel_idle_19: -6080500568807393564
+      isabel_idle_2: 482556513252867017
+      isabel_idle_20: 8788720063903091827
+      isabel_idle_21: 1447020632792539058
+      isabel_idle_22: 6557427722591869021
+      isabel_idle_23: -5026855792942902001
+      isabel_idle_24: -6217986088880083203
+      isabel_idle_25: 2609031909306160516
+      isabel_idle_26: 4231535693249646628
+      isabel_idle_27: 1345256648155275419
+      isabel_idle_28: 575936459599097292
+      isabel_idle_29: -7847725941551860760
+      isabel_idle_3: -2307812491671512139
+      isabel_idle_30: 1995441029712100089
+      isabel_idle_31: -1458116060969485394
+      isabel_idle_32: 4071914470563754487
+      isabel_idle_33: 329908120458503028
+      isabel_idle_34: -4861908455568335114
+      isabel_idle_35: 235504763329209598
+      isabel_idle_36: 6713248812706845433
+      isabel_idle_37: 3474698301599102418
+      isabel_idle_38: -4420590721723982301
+      isabel_idle_39: -3036283258789756305
+      isabel_idle_4: -6312756297445482913
+      isabel_idle_40: -8828634525927832531
+      isabel_idle_41: -5895726398385426006
+      isabel_idle_42: -3820269851571627026
+      isabel_idle_43: -7668154969218993227
+      isabel_idle_44: -4978429029135476562
+      isabel_idle_45: 8251046629571614306
+      isabel_idle_46: 8481894959005156552
+      isabel_idle_47: -8684017340850140179
+      isabel_idle_48: -5971696633186282481
+      isabel_idle_49: -9010747218280884802
+      isabel_idle_5: -5750688021059240156
+      isabel_idle_50: 2747033577730715800
+      isabel_idle_51: 5716593868558718533
+      isabel_idle_52: -7369768887747590257
+      isabel_idle_53: 9019159926405497729
+      isabel_idle_54: 2340490474420776511
+      isabel_idle_55: 2438568902446700611
+      isabel_idle_56: -6260199848501738789
+      isabel_idle_57: 6480637403727297881
+      isabel_idle_58: 4477920214140133300
+      isabel_idle_59: 9092967531327183443
+      isabel_idle_6: 6596156981798173680
+      isabel_idle_60: 4817126343472918606
+      isabel_idle_61: -1406809358013845586
+      isabel_idle_62: -7198010882513352342
+      isabel_idle_63: -2940201308674857646
+      isabel_idle_64: -5368666610334905456
+      isabel_idle_65: 2900058333011566748
+      isabel_idle_66: 5090010106316179778
+      isabel_idle_67: -7518473710871054934
+      isabel_idle_68: 6968328210731964177
+      isabel_idle_69: 4202263214936167566
+      isabel_idle_7: 2345528521345668170
+      isabel_idle_70: -3887217057552899326
+      isabel_idle_71: 6318633080072528610
+      isabel_idle_72: -380495262549361458
+      isabel_idle_73: -6059479254816612291
+      isabel_idle_74: -3566953405321504374
+      isabel_idle_75: -2789829501046510144
+      isabel_idle_76: -7321462479696346609
+      isabel_idle_77: -6441438768038774808
+      isabel_idle_78: 5279695086997768695
+      isabel_idle_79: 8013494097716456332
+      isabel_idle_8: -4733806198872260236
+      isabel_idle_80: 511732517213829430
+      isabel_idle_81: 8314444962913933478
+      isabel_idle_82: -8040005907002395951
+      isabel_idle_83: -3493082404850882257
+      isabel_idle_84: 1747529490577212308
+      isabel_idle_85: 3908581171148324944
+      isabel_idle_86: 177666419267295132
+      isabel_idle_87: 7515841556395127618
+      isabel_idle_88: -1535133724088880065
+      isabel_idle_89: 5418404751076729580
+      isabel_idle_9: 8087359430969469211
+      isabel_idle_90: -5893543144184032639
+      isabel_idle_91: 5309803785338444607
+      isabel_idle_92: -6090346263379398105
+      isabel_idle_93: -1197795099117647103
+      isabel_idle_94: -127466007710401497
+      isabel_idle_95: -5216255668072420781
+      isabel_idle_96: 7774261566682182476
+      isabel_idle_97: -5126726046826893100
+      isabel_idle_98: -3411580397357117979
+      isabel_idle_99: 6968492470436976802
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

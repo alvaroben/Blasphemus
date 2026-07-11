@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 2295b4c3032bfac49a93eff1d50614d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -585409362614620861
+    second: isabel_walkForward_0
+  - first:
+      213: -3658275244200278832
+    second: isabel_walkForward_1
+  - first:
+      213: 6160577091138965168
+    second: isabel_walkForward_2
+  - first:
+      213: -6228768576754496496
+    second: isabel_walkForward_3
+  - first:
+      213: -4871680411547133127
+    second: isabel_walkForward_4
+  - first:
+      213: -2982218118547250123
+    second: isabel_walkForward_5
+  - first:
+      213: -1249225750109522223
+    second: isabel_walkForward_6
+  - first:
+      213: -306073681611833712
+    second: isabel_walkForward_7
+  - first:
+      213: -1564054492065153257
+    second: isabel_walkForward_8
+  - first:
+      213: -7657708504264768729
+    second: isabel_walkForward_9
+  - first:
+      213: 5193138296269534618
+    second: isabel_walkForward_10
+  - first:
+      213: -4724713251722824653
+    second: isabel_walkForward_11
+  - first:
+      213: 6063275972901753513
+    second: isabel_walkForward_12
+  - first:
+      213: -1384627292677899079
+    second: isabel_walkForward_13
+  - first:
+      213: -2636273653351848630
+    second: isabel_walkForward_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: isabel_walkForward_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 266
+        width: 90
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dea2d494530e7f0800000000000000
+      internalID: -585409362614620861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 133
+        width: 92
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d446da3c023b3dc0800000000000000
+      internalID: -3658275244200278832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 262
+        width: 91
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be4fb86934ce7550800000000000000
+      internalID: 6160577091138965168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_3
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 265
+        width: 88
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cce6a1bf7fe89a0800000000000000
+      internalID: -6228768576754496496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_4
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 133
+        width: 90
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b118a1a70546cb0800000000000000
+      internalID: -4871680411547133127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_5
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 265
+        width: 88
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534e141fb680d96d0800000000000000
+      internalID: -2982218118547250123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_6
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 265
+        width: 88
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d673788ccbd9aee0800000000000000
+      internalID: -1249225750109522223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 90
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e3e64bb9b90cbf0800000000000000
+      internalID: -306073681611833712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 0
+        width: 95
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f3a17e9bc5b4ae0800000000000000
+      internalID: -1564054492065153257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_9
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 131
+        width: 91
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7238fc900ba5ab590800000000000000
+      internalID: -7657708504264768729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_10
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 0
+        width: 91
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a957f9a14cbb11840800000000000000
+      internalID: 5193138296269534618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_11
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 131
+        width: 89
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334fa7584527e6eb0800000000000000
+      internalID: -4724713251722824653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_12
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 91
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a258fb6f55152450800000000000000
+      internalID: 6063275972901753513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_13
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 131
+        width: 89
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc7f9930d0d8cce0800000000000000
+      internalID: -1384627292677899079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: isabel_walkForward_14
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 0
+        width: 91
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45ed3174131a6bd0800000000000000
+      internalID: -2636273653351848630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      isabel_walkForward_0: -585409362614620861
+      isabel_walkForward_1: -3658275244200278832
+      isabel_walkForward_10: 5193138296269534618
+      isabel_walkForward_11: -4724713251722824653
+      isabel_walkForward_12: 6063275972901753513
+      isabel_walkForward_13: -1384627292677899079
+      isabel_walkForward_14: -2636273653351848630
+      isabel_walkForward_2: 6160577091138965168
+      isabel_walkForward_3: -6228768576754496496
+      isabel_walkForward_4: -4871680411547133127
+      isabel_walkForward_5: -2982218118547250123
+      isabel_walkForward_6: -1249225750109522223
+      isabel_walkForward_7: -306073681611833712
+      isabel_walkForward_8: -1564054492065153257
+      isabel_walkForward_9: -7657708504264768729
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
